@@ -1,12 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Easy Scan</title>
+    <title>EasyScan</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f8f8;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #008000;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .product {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .product img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .product h2 {
+            margin: 10px 0;
+            color: #333;
+        }
+        .product p {
+            color: #777;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+        footer a {
+            color: #ff5722;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
 <body>
-    <h1>EasyScan repository</h1>
-    <a href="mailto:atari.omar@gmail.com">Contactez-nous</a>
+    <header>
+        <h1>EasyScan</h1>
+    </header>
+    <div class="container">
+        <div class="product">
+            <img src="assets/Easyscan.png" alt="EasyScan">
+            <h2>Scan de produits alimentaires.</h2>
+            <p>MVP to scan food products</p>
+        </div>
+    </div>
+    <footer>
+        <p>Contactez-nous : <a href="mailto:atari.omar@gmail.com,omarreguadi@gmail.com">Envoyer un Email</a></p>
+    </footer>
 </body>
 </html>
